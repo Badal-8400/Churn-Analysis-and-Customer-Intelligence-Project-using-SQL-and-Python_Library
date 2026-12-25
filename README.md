@@ -36,9 +36,9 @@ For this, we only need to look at three things:
 • "Who": Identifying which customers left or will leave in future 
 • "Why": Analyzing their behavior before they left.
 • "When": Finding the "danger zone" – point when a user leave
-### Business Type                                ### Churn Definition
- SaaS                                               Subscription canceled
-E-commerce                                          No purchase in 90 days
+### Business Type                                   Churn Definition
+#### SaaS                                               Subscription canceled
+#### E-commerce                                          No purchase in 90 days
 Adtech                                              Using service/app in 90 – 120 days
 Streaming                                           Membership inactive
 Telecom                                             Account terminated
