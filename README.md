@@ -38,7 +38,6 @@ For this, we only need to look at three things:
 ### • "When": Finding the "danger zone" – point when a user leave
 
 ### Business Type                                   Churn Definition
-
 #### SaaS                                           Subscription canceled
 #### E-commerce                                     No purchase in 90 days
 Adtech                                              Using service/app in 90 – 120 days
