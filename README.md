@@ -1,7 +1,7 @@
 # Churn-Analysis-and-Customer-Intelligence-Project-using-SQL-and-Python_Library
 
-You Learn – Churn Analysis & Customer Intelligence
-1. The Business Challenge
+## You Learn – Churn Analysis & Customer Intelligence
+### 1. The Business Challenge
 In the hyper-competitive OTT landscape (Netflix, Hotstar, Prime), retention is the only way to survive. You will 
 act as a Data Analyst tasked with identifying high-risk subscribers using a multi-dimensional dataset (Customer 
 demographics, Subscription tiers, and Support escalations).
@@ -13,4 +13,9 @@ cleaning, feature engineering, analytics), Behavioral Visualization, Writing Act
 • Advanced Feature Engineering: Data imports, calculating tenure, churn rates, and customer aging. 
 • Executive Reporting: Translating technical findings into billion-dollar business insights.
 Note: This isn't just a coding exercise, it’s a business solution. You’ll leave with a portfolio-ready project 
-applicable to E-commerce, SaaS, Fintech and Adtech industries
+applicable to E-commerce, SaaS, Fintech and Adtech industries.
+
+
+
+
+
