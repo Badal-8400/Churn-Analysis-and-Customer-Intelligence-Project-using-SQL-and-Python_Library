@@ -33,12 +33,12 @@ applicable to E-commerce, SaaS, Fintech and Adtech industries.
 ## Churn Definition by Business 
 Churn analysis is the process of figuring out why customers stop doing business with you.
 For this, we only need to look at three things:
-• "Who": Identifying which customers left or will leave in future 
-• "Why": Analyzing their behavior before they left.
-• "When": Finding the "danger zone" – point when a user leave
+### • "Who": Identifying which customers left or will leave in future 
+### • "Why": Analyzing their behavior before they left.
+### • "When": Finding the "danger zone" – point when a user leave
 ### Business Type                                   Churn Definition
-#### SaaS                                               Subscription canceled
-#### E-commerce                                          No purchase in 90 days
+#### SaaS                                           Subscription canceled
+#### E-commerce                                     No purchase in 90 days
 Adtech                                              Using service/app in 90 – 120 days
 Streaming                                           Membership inactive
 Telecom                                             Account terminated
