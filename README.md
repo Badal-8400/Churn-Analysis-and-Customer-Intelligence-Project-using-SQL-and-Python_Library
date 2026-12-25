@@ -18,6 +18,7 @@ applicable to E-commerce, SaaS, Fintech and Adtech industries.
 
 
 ## Churn Analysis - Roadmap
+
 ### • Connect SQL database to Python – pandas and sqlite3
 ### • Data import using SQL query in Python – pandas and sqlite3
 ### • Data Cleaning – numpy and pandas 
@@ -30,6 +31,7 @@ applicable to E-commerce, SaaS, Fintech and Adtech industries.
 ### • Insights on ppt – key insights, next steps, impact to show in resume
 
 
+
 ## Churn Definition by Business 
 Churn analysis is the process of figuring out why customers stop doing business with you.
 For this, we only need to look at three things:
@@ -38,7 +40,9 @@ For this, we only need to look at three things:
 ### • "When": Finding the "danger zone" – point when a user leave
 
 
+
 ## Calculated metrics
+
 ### KPI = Formula
 ### churn rate = churned customer / total customers
 ### Churn by plan type = churn rate GROUP BY plan_type (Basic/Standard/Premium)
@@ -52,7 +56,10 @@ For this, we only need to look at three things:
 ### Correlation: escalations → churn = churn rate WHERE escalations ≥ 1 vs 0
 
 
-## Insights
+
+
+## Insights 
+
 ### Insights
 ### • Churn Rate: 28.6%   |  Retention Rate:  71.4%.
 ### • Most of the churn is from basic subscription plan – nothing to worry in terms of major revenue impact .
@@ -70,7 +77,10 @@ For this, we only need to look at three things:
 ### • Focus on customers with ‘High’ & ‘Med’ churn risk, check their LTV (to make priority list), complaint request, reach out to them through email, sms, calls and fix their issue.
 
 
+
+
 ## Portfolio Project - Summary
+
 ### • Churn & Revenue Impact (general summary)
 Engineered an end-to-end churn analytics pipeline for an OTT subscription platform by integrating multi-table subscriber 
 data across acquisition type, contract structure, and plan tier (20+ KPIs). Uncovered a significant churn disparity between 
@@ -88,7 +98,9 @@ customers, decomposed cancellation drivers into competitor switching, pricing se
 translated findings into a prioritised product and pricing roadmap presented to the platform's growth team.
 
 
+
 ## Portfolio Project - Summary
+
 ### • Churn & Revenue Impact (general summary + with numbers from dataset)
 Engineered an end-to-end churn analytics pipeline for an OTT subscription dataset (20+ KPIs), identifying a 28.6% 
 overall churn rate and surfacing that monthly-contract subscribers churned at 55.6%, which is 6.7 times the 8.3% 
