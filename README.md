@@ -37,28 +37,19 @@ For this, we only need to look at three things:
 ### • "Why": Analyzing their behavior before they left.
 ### • "When": Finding the "danger zone" – point when a user leave
 
-### Business Type                                   Churn Definition
-#### SaaS                                           Subscription canceled
-#### E-commerce                                     No purchase in 90 days
-Adtech                                              Using service/app in 90 – 120 days
-Streaming                                           Membership inactive
-Telecom                                             Account terminated
-Banking                                             No transactions for X month
- 
-
 
 ## Calculated metrics
-### KPI                                         ### Formula
-churn rate                                      churned customer / total customers
-Churn by plan type                              churn rate GROUP BY plan_type (Basic/Standard/Premium)
-Churn by state                                  churn rate GROUP BY country, state
-Retention rate                                  1-churn rate
-ARPU                                            SUM(monthly_charges) / COUNT(active customerid)
-Average customer tenure                         AVG(DATEDIFF(cancellation_date OR NOW(), subscription_start_date))
-Revenue at risk                                 SUM(monthly_charges) WHERE churn_score > 70
-Escalation rate                                 SUM(escalations) / COUNT(complaints) × 100
-Avg complaints per customer                     COUNT(complaints) / COUNT(DISTINCT customerid)
-Correlation: escalations → churn                churn rate WHERE escalations ≥ 1 vs 0
+### KPI = Formula
+### churn rate = churned customer / total customers
+### Churn by plan type = churn rate GROUP BY plan_type (Basic/Standard/Premium)
+### Churn by state = churn rate GROUP BY country, state
+### Retention rate = 1-churn rate
+### ARPU = SUM(monthly_charges) / COUNT(active customerid)
+### Average customer tenure = AVG(DATEDIFF(cancellation_date OR NOW(), subscription_start_date))
+### Revenue at risk = SUM(monthly_charges) WHERE churn_score > 70
+### Escalation rate = SUM(escalations) / COUNT(complaints) × 100
+### Avg complaints per customer = COUNT(complaints) / COUNT(DISTINCT customerid)
+### Correlation: escalations → churn = churn rate WHERE escalations ≥ 1 vs 0
 
 
 ## Insights
